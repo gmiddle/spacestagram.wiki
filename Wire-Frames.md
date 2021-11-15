@@ -1,4 +1,4 @@
-## Spacestagram will have similar functionality and rough styling inspiration from Instagram
+Spacestagram will have similar functionality and rough styling inspiration from Instagram
 
 
 ### Login / Splash Page
