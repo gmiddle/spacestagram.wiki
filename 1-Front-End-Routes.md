@@ -18,9 +18,9 @@ This page displays a signup form.
 * `GET /signup`
 * `POST /signup`
 
-## `/games`
-
-This page displays the most recently added Games, as well as a navigation bar with a logout button and a search bar(bonus).  Each Game can be clicked to take the user to the specific page for that Game that will have more details like reviews, a rating, short description, and genre tags (bonus).
+## `/users/:id`
+### User Profile Page
+This page displays the profile page for the user which includes the content that they have created.  It also displays a navigation bar with a logout and home(logo) button.  Each piece of content (Posts) can be clicked to take the user to the specific page for that Post that will have more details like comments, likes, short description, and an image (w/ AWS integration).
 
 * `GET /games`
 
